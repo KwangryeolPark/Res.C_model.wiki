@@ -14,3 +14,6 @@
 
 ## 함수 및 source 파일 설명
 <a href="https://github.com/KwangryeolPark/Res.C_model/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85-%EB%B0%8F-source-file-%EC%84%A4%EB%AA%85"> 함수 및 source 파일 설명 </a>
+
+## 예시 설명
+<a href="https://github.com/KwangryeolPark/Res.C_model/wiki/%EC%98%88%EC%8B%9C-%EC%84%A4%EB%AA%85">예시 설명</a>
